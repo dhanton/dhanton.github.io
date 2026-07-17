@@ -44,7 +44,7 @@ You can check all my game credits in [MobyGames](https://www.mobygames.com/perso
 
 ## Technical Skills
 - **Programming Languages** - C, C++, Odin, C#, Go, Python.
-- **Frameworks/Libraries** - Qt, WinAPI, .NET, ImGui, Raylib, Qiskit.
+- **Frameworks/Libraries** - ImGui, Qt, WinAPI, .NET, Raylib, Qiskit.
 - **Tools** - Git, Perforce, Jira, Jenkins, Docker.
 - **Other** - Advanced Math and Physics, System Design, Dynamic Programming, Graph Algorithms, Monte-Carlo Methods, Complexity Theory, Databases, Elementary Computer Graphics, Concurrent Programming.
 
