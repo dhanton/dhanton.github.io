@@ -14,7 +14,7 @@ permalink: /resume/
 [Oct 2023 - April 2025]
 {: .text-right}
 
-- **Creative Assembly (C++ Tools Programmer)** - Primarly worked on the automated testing, crash management, and build systems for all Total War games. I also wrote some game code to help detect and collect game crashes.
+- **Creative Assembly (C++ Tools Programmer)** - Primarily worked on the automated testing, crash management, and build systems for all Total War games. I also wrote some game code to help detect and collect game crashes.
 
 [Dec 2020 - May 2023]
 {: .text-right}
@@ -32,7 +32,7 @@ permalink: /resume/
 You can check all my game credits in [MobyGames](https://www.mobygames.com/person/1230223/diego-ximenez){:target="_blank" rel="noopener"}.
 
 ## Non-profit Work
-- **Grupo de Apoyo** - Co-running a school support group for underpriviledged children in my local community.
+- **Grupo de Apoyo** - Co-running a school support group for underprivileged children in my local community.
 
 [Sep 2023 - Present]
 {: .text-right}
