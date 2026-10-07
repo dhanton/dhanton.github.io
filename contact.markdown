@@ -7,7 +7,7 @@ I'm currently available for contract work and other job opportunities.
 
 For this, or if you just want to chat, feel free to reach out at [dximenez@ucm.es](mailto:dximenez@ucm.es).
 
-This page feels empty. Therefore, dog:
+And now some pictures of my dog:
 
 ![Xana 1](/assets/img/xana/xana_1.jpg){: .xana-img loading="lazy"}
 

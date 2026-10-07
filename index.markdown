@@ -2,9 +2,11 @@
 layout: default
 title: About
 ---
-Hi! I'm Diego. You might've seen me around as *Dhanton*. I'm a Physicist and Software Engineer from Spain, with over 5 years of professional C++ experience.
+Hi! I'm Diego. You might've seen me around as *Dhanton*. I'm a Physicist and Software Engineer from Spain, with over 5 years of professional C++ experience. I specialize in game programming, with a particular interest in gameplay, multiplayer, and engine programming.
 
-I specialize in game programming, with a particular interest in gameplay, multiplayer, and engine programming. Lately, I've been learning [Odin](https://odin-lang.org){:target="_blank" rel="noopener"}, and have rediscovered my love for writing small and simple computer programs.
+I'm currently developing a real-time collectible card game in [Odin](https://odin-lang.org){:target="_blank" rel="noopener"}.
+
+Streaming at [twitch.tv/dhanton](https://www.twitch.tv/dhanton){:target="_blank" rel="noopener"} sometimes.
 
 <section class="projects">
   <h1 class="page-title">Projects</h1>

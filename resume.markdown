@@ -6,7 +6,7 @@ permalink: /resume/
 ## Experience
 - **Age of Delirium (Game Programmer)** - Developed a "Twitch plays" multiplayer strategy game in C++, with support for 4+ streamers and thousands of concurrent players via Twitch chat.
 
-[April 2025 - Present]
+[April 2025 - May 2026]
 {: .text-right}
 
 - **MEGA Cloud Services (C++ Engineer)** - Worked on developing and maintaining the MEGA Command Line application. I also did some work on the underlying SDK for all MEGA applications.
