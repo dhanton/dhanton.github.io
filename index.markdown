@@ -4,9 +4,7 @@ title: About
 ---
 Hi! I'm Diego. You might've seen me around as *Dhanton*. I'm a Physicist and Software Engineer from Spain, with over 5 years of professional C++ experience. I specialize in game programming, with a particular interest in gameplay, multiplayer, and engine programming.
 
-I'm currently developing a real-time collectible card game in [Odin](https://odin-lang.org){:target="_blank" rel="noopener"}.
-
-Streaming at [twitch.tv/dhanton](https://www.twitch.tv/dhanton){:target="_blank" rel="noopener"} sometimes.
+Currently developing games from scratch in [Odin](https://odin-lang.org){:target="_blank" rel="noopener"}, and sometimes streaming my progress on [Twitch](https://www.twitch.tv/dhanton){:target="_blank" rel="noopener"}.
 
 <section class="projects">
   <h1 class="page-title">Projects</h1>
